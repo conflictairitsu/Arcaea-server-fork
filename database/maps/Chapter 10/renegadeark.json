@@ -1,0 +1,124 @@
+{
+    "map_id": "renegadeark",
+    "require_id": "",
+    "require_type": "",
+    "requires": [],
+    "requires_any": [],
+    "is_legacy": false,
+    "beyond_health": 100,
+    "character_affinity": [],
+    "affinity_multiplier": [],
+    "chapter": 10,
+    "available_from": -1,
+    "available_to": 2106124800000,
+    "is_repeatable": false,
+    "coordinate": "0,0",
+    "step_count": 19,
+    "custom_bg": "",
+    "stamina_cost": 2,
+    "is_breached": false,
+    "disable_over": false,
+    "curr_position": 0,
+    "curr_capture": 0,
+    "is_locked": false,
+    "steps": [
+        {
+            "position": 0,
+            "capture": 1
+        },
+        {
+            "position": 1,
+            "capture": 18
+        },
+        {
+            "position": 2,
+            "capture": 11
+        },
+        {
+            "position": 3,
+            "capture": 14
+        },
+        {
+            "position": 4,
+            "capture": 9
+        },
+        {
+            "position": 5,
+            "capture": 7,
+            "items": [
+                {
+                    "type": "fragment",
+                    "amount": 150
+                }
+            ]
+        },
+        {
+            "position": 6,
+            "capture": 8
+        },
+        {
+            "position": 7,
+            "capture": 20
+        },
+        {
+            "position": 8,
+            "capture": 19
+        },
+        {
+            "position": 9,
+            "capture": 1,
+            "plus_stamina_value": 2,
+            "step_type": [
+                "plusstamina"
+            ]
+        },
+        {
+            "position": 10,
+            "capture": 18
+        },
+        {
+            "position": 11,
+            "capture": 11
+        },
+        {
+            "position": 12,
+            "capture": 14
+        },
+        {
+            "position": 13,
+            "capture": 9
+        },
+        {
+            "position": 14,
+            "capture": 7,
+            "items": [
+                {
+                    "type": "fragment",
+                    "amount": 150
+                }
+            ]
+        },
+        {
+            "position": 15,
+            "capture": 8
+        },
+        {
+            "position": 16,
+            "capture": 20
+        },
+        {
+            "position": 17,
+            "capture": 19
+        },
+        {
+            "position": 18,
+            "capture": 0,
+            "items": [
+                {
+                    "type": "world_song",
+                    "id": "renegadeark"
+                }
+            ]
+        }
+    ]
+}

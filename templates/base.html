@@ -1,0 +1,44 @@
+<!doctype html>
+<meta name="csrf-token" content="{{ csrf_token() }}">
+<title>{% block title %}{% endblock %} - Arcaea Server</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<nav>
+    <h1>Arcaea Server</h1>
+    <ul>
+        {% if g.user %}
+        <li><span>{{ g.user['username'] }}</span>
+        <li><a href="{{ url_for('index.index') }}">Home</a>
+        <li><a href="{{ url_for('login.logout') }}">Log Out</a> {% else %}
+        <li><a href="{{ url_for('login.login') }}">Log In</a> {% endif %}
+    </ul>
+</nav>
+<section class="content">
+    <header>
+        {% block header %}{% endblock %}
+    </header>
+    {% for message in get_flashed_messages() %}
+    <div class="flash">{{ message }}</div>
+    {% endfor %} {% block content %}{% endblock %}
+</section>
+
+<footer id="footer" class="footer">Made by Lost@2020-2022</footer>
+<script>
+    (function () {
+        // Inject the CSRF token into every POST form on the page.
+        var meta = document.querySelector('meta[name="csrf-token"]');
+        if (!meta) return;
+        var token = meta.getAttribute('content');
+        var addToken = function (form) {
+            // Use getAttribute: form.method is shadowed by controls named "method".
+            if (!form || (form.getAttribute('method') || 'get').toLowerCase() !== 'post') return;
+            if (form.querySelector('input[name="_csrf_token"]')) return;
+            var input = document.createElement('input');
+            input.type = 'hidden';
+            input.name = '_csrf_token';
+            input.value = token;
+            form.appendChild(input);
+        };
+        Array.prototype.forEach.call(document.querySelectorAll('form'), addToken);
+        document.addEventListener('submit', function (e) { addToken(e.target); }, true);
+    })();
+</script>

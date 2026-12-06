@@ -1,0 +1,8 @@
+database/*.db
+database/backup/
+config.py
+songs/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
