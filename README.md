@@ -2,7 +2,7 @@
 A small, self hosted Arcaea server mainly written in Python with Flask. Which simulates online features of the game.
 > [!NOTE]
 > It's a fork of [Lost-MSth/Arcaea-server](https://github.com/Lost-MSth/Arcaea-server).
-> And fork of [qualia-ideaesthesia](https://github.com/qualia-ideaesthesia/Taikari)
+> And fork of [qualia-ideaesthesia](https://github.com/qualia-ideaesthesia/Taikari).
 > So all credits to the original design and implemention goes to it's authors.
 
 > [!CAUTION]
