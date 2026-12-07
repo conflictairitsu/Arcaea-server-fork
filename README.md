@@ -1,5 +1,5 @@
 ## Arcaea-server-fork
-Compatible client version: **v7.3.1**
+Arcaea >= **v7.3.1**
 
 A small, self hosted Arcaea server mainly written in Python with Flask. Which simulates online features of the game.
 > [!NOTE]
