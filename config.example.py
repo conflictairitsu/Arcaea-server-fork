@@ -84,8 +84,7 @@ class Config():
 
     '''
     --------------------
-    Session key of web background management page
-    Use long string for extra security.
+    Session key of web background management page.
     '''
     SECRET_KEY = '1234567890' # Change it and use long string for extra security
     '''
@@ -115,7 +114,7 @@ class Config():
     
     '''
     --------------------
-    Use this if you how it works.
+    Use this if you know how it works.
     '''
     REMOTE_DOWNLOAD_OPTIONS = {
         'nginx': {
