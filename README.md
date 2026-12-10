@@ -20,6 +20,6 @@ A small, self hosted Arcaea server mainly written in Python with Flask. Which si
   - `limits` >= 2.7.0
 - A production WSGI server: `gunicorn` (default), `waitress`, or `gevent`
 
-# Credits
+## Credits
 Fork: [qualia-ideaesthesia](https://github.com/qualia-ideaesthesia/Taikari) and it's
 Original project: [Lost-MSth/Arcaea-server](https://github.com/Lost-MSth/Arcaea-server)
