@@ -6,7 +6,7 @@ class Config:
     HOST = '0.0.0.0'
     PORT = 8000
 
-    DEPLOY_MODE = 'flask_multithread'
+    DEPLOY_MODE = 'gunicorn'
     USE_PROXY_FIX = False
     USE_CORS = False
 
